@@ -5,12 +5,12 @@ Go 是一个开源的编程语言，它能让构造简单、可靠且高效的�
 go-1.8 Darwin x86_64 下载
 ```
 $ wget http://xxxxxxxxx/install/go-1.8/\
-go1.8.darwin-amd64.tar.gz --user=dg --password=On1shiuva4
+go1.8.darwin-amd64.tar.gz --user=dg --password=xxxxxxxxxxxx
 ```
 go-1.8 Linux x86_64 下载
 ```
 $ wget http://xxxxxxxxx/install/go-1.8/\
-go1.8.linux-amd64.tar.gz --user=dg --password=On1shiuva4
+go1.8.linux-amd64.tar.gz --user=dg --password=xxxxxxxxxxxxx
 ```
 
 ### 1.2. 安装
@@ -82,12 +82,12 @@ CGO_LDFLAGS="-g -O2"
 ### 2.1. 下载
 sublime-3126 Darwin x86_64 下载
 ```
-$ wget http://ark.mytorchwood.com:6688/install/sublime-3126/\
-sublime-text_build-3126_amd64.dmg --user=dg --password=On1shiuva4
+$ wget http://xxxxxxxxxxx/install/sublime-3126/\
+sublime-text_build-3126_amd64.dmg --user=dg --password=xxxxxxxxxx
 ```
 sublime-3126 Ubuntu x86_64 下载
 ```
-$ wget http://ark.mytorchwood.com:6688/install/sublime-3126/\
+$ wget http://xxxxxxxxxxxxxx/install/sublime-3126/\
 sublime-text_build-3126_amd64.deb --user=dg --password=On1shiuva4
 ```
 
@@ -109,7 +109,7 @@ import urllib.request,os,hashlib; h = 'eb2297e1a458f27d836c04bb0cbaf282' + 'd0e7
 如有报错，请下载如下内容：
 
 ```
-wget http://ark.mytorchwood.com:6688/install/sublime-3126/Package%20Control.sublime-package --user=dg --password=On1shiuva4
+wget http://xxxxxxxxx/install/sublime-3126/Package%20Control.sublime-package --user=dg --password=xxxxxxxxxx
 ```
 
 在Sublime Text 3中打开Preferences > Browse Packages…目录，向上一层，打开Installed Packages文件夹，拷贝Package Control.sublime-package到Installed Packages/目录下，并重启Sublime Text 3
